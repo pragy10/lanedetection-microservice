@@ -1,0 +1,3 @@
+/lanedetection
+*.pt
+/app/__pycache__
